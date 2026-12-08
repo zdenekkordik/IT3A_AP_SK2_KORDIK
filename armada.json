@@ -1,0 +1,20 @@
+[
+   {
+      "jmeno": "Adam",
+      "hodnost": "vojín",
+      "zdravi": 100,
+      "energie": 19
+   },
+   {
+      "jmeno": "Franta",
+      "hodnost": "vojín",
+      "zdravi": 100,
+      "energie": 59
+   },
+   {
+      "jmeno": "Pepa",
+      "hodnost": "vojín",
+      "zdravi": 100,
+      "energie": 70
+   }
+]
